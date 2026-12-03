@@ -1,0 +1,13 @@
+streamlit
+pandas
+pydantic
+langgraph
+langchain-openai
+langchain-google-genai
+langchain-core
+langchain-community
+tavily-python
+python-dotenv
+google-genai
+requests
+pillow
